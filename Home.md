@@ -1,5 +1,5 @@
-1. 获取AccessToken,可以调用如下方法
-`public WechatResult getAccessTokenObject(String key,String secret){
+1. 可以通过 Connection对象中的 getAccessTokenObject 方法来获取 AccessToken，该方法的传参是 key,secret,可在公众号后台进行获取
+public WechatResult getAccessTokenObject(String key,String secret){
 		WechatResult result = new WechatResult();
 		String jsonData = getAccessToken(key,secret);
 		JSONObject object = JSONObject.parseObject(jsonData);
@@ -12,4 +12,4 @@
 		}
 		result.setMsg(jsonData);
 		return result;
-	}`
+	}
