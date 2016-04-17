@@ -22,3 +22,14 @@
 		return result;
 	}
 ```
+2. 也可以使用如下代码来获取json数据
+``` 
+public String getAccessToken(String key, String secret) {
+		TreeMap<String, String> map = new TreeMap<String, String>();
+		map.put("grant_type", "client_credential");
+		map.put("appid", key);
+		map.put("secret", secret);
+		String result = HttpDefaultExecute("GET", token_path, map, "");
+		return result;
+	}
+```
